@@ -1,0 +1,15 @@
+// Quick test to verify Three.js is working
+import * as THREE from 'three';
+
+console.log('Three.js version:', THREE.REVISION);
+console.log('Three.js test: Creating basic geometry...');
+
+// Test basic Three.js functionality
+const geometry = new THREE.BoxGeometry(1, 1, 1);
+const material = new THREE.MeshBasicMaterial({ color: 0x00ff00 });
+const cube = new THREE.Mesh(geometry, material);
+
+console.log('Three.js test passed - geometry created successfully');
+console.log('Cube vertices:', geometry.attributes.position.count);
+
+export { cube }; // Export to avoid unused variable warning
